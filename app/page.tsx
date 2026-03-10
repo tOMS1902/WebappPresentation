@@ -114,7 +114,7 @@ export default function Home() {
         <div className="flex items-center gap-2">
           <Globe size={24} style={{ color: "#c9a84c" }} />
           <span className="text-xl font-bold tracking-wide" style={{ color: "#c9a84c" }}>
-            GlobeTrotter
+            RemoteTravel.ie
           </span>
         </div>
         <button
@@ -345,7 +345,7 @@ export default function Home() {
 
       {/* PAGE FOOTER */}
       <footer className="border-t px-6 py-8 text-center text-sm opacity-50" style={{ borderColor: "#c9a84c22" }}>
-        © {new Date().getFullYear()} GlobeTrotter · Experience the World, Support the Local.
+        © {new Date().getFullYear()} RemoteTravel.ie · Experience the World, Support the Local.
       </footer>
     </div>
   );

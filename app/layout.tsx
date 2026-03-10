@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "GlobeTrotter – Experience the World, Support the Local",
+  title: "RemoteTravel.ie – Experience the World, Support the Local",
   description: "Virtual travel experiences that fund local conservation and communities.",
   viewport: "width=device-width, initial-scale=1",
 };
